@@ -1,0 +1,10 @@
+a = int(input("Enter thr number"))
+b = int(input("Enter the number"))
+
+print("Sum:",a+b)
+print("Subtract:",a-b)
+print("Multiply:",a*b)
+print("Division:",a/b)
+print("Floor Division:",a//b)
+print("Modulus:",a%b)
+print("Power:",a**b)
